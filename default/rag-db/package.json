@@ -1,0 +1,50 @@
+{
+  "name": "@____username____/____moduleName____",
+  "version": "0.1.0",
+  "description": "____moduleDesc____",
+  "author": "____fullName____ <____email____>",
+  "license": "SF",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./manifest": "./manifest.json",
+    "./signature": "./signature.json",
+    "./loader": "./loader.js"
+  },
+  "homepage": "https://github.com/____username____/____moduleName____",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/____username____/____moduleName____.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "chunks/",
+    "shards/",
+    "embeddings/",
+    "manifest.json",
+    "signature.json",
+    "loader.js",
+    "index.js"
+  ],
+  "keywords": [
+    "rag",
+    "embeddings",
+    "san-francisco",
+    "civic-data",
+    "open-data",
+    "lazy-loading"
+  ],
+  "rag": {
+    "schema_version": "2.0.0",
+    "namespace": "____namespace____",
+    "tier1": true,
+    "tier2": false,
+    "lazyLoad": {
+      "enabled": true,
+      "baseUrl": "https://raw.githubusercontent.com/____username____/____moduleName____/main"
+    }
+  }
+}

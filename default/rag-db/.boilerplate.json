@@ -1,0 +1,55 @@
+{
+  "type": "module",
+  "requiresWorkspace": false,
+  "questions": [
+    {
+      "name": "____moduleName____",
+      "message": "Enter the database module name (e.g., permits-db)",
+      "required": true
+    },
+    {
+      "name": "____moduleDesc____",
+      "message": "Enter the database description",
+      "required": true
+    },
+    {
+      "name": "____namespace____",
+      "message": "Enter the namespace (e.g., sf://permits)",
+      "required": true
+    },
+    {
+      "name": "____topic____",
+      "message": "Enter the topic name (e.g., Building Permits)",
+      "required": true
+    },
+    {
+      "name": "____topicIcon____",
+      "message": "Enter topic icon emoji",
+      "default": "📊",
+      "required": false
+    },
+    {
+      "name": "____datasetId____",
+      "message": "Enter the primary data.sfgov.org dataset ID",
+      "required": false
+    },
+    {
+      "name": "____fullName____",
+      "message": "Enter author full name",
+      "defaultFrom": "git.user.name",
+      "required": true
+    },
+    {
+      "name": "____email____",
+      "message": "Enter author email",
+      "defaultFrom": "git.user.email",
+      "required": true
+    },
+    {
+      "name": "____username____",
+      "message": "Enter your github username/org",
+      "default": "city-of-san-francisco",
+      "required": true
+    }
+  ]
+}

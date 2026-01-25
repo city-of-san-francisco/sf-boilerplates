@@ -1,0 +1,13 @@
+{
+  "repo_id": "____moduleName____",
+  "version": "2.0.0",
+  "routing": {
+    "primary_keywords": [],
+    "secondary_keywords": [],
+    "geographic_keywords": ["mission", "soma", "downtown", "castro", "sunset", "richmond"],
+    "exclude_keywords": []
+  },
+  "description": "____moduleDesc____",
+  "sample_queries": [],
+  "description_embedding": null
+}

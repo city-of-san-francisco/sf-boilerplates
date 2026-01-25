@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0.0",
+  "repo_id": "____moduleName____",
+  "org": "____username____",
+  "namespace": "____namespace____",
+  "topic": {
+    "name": "____topic____",
+    "description": "____moduleDesc____",
+    "icon": "____topicIcon____"
+  },
+  "source": {
+    "platform": "data.sfgov.org",
+    "api": "SODA",
+    "dataset_id": "____datasetId____",
+    "url": "https://data.sfgov.org/"
+  },
+  "sync": {
+    "last_sync": null,
+    "total_rows": 0,
+    "sync_strategy": "full"
+  },
+  "stats": {
+    "total_chunks": 0,
+    "total_shards": 0,
+    "avg_chunk_tokens": 0
+  },
+  "embeddings": {
+    "model": "nvidia/llama-embed-nemotron-8b",
+    "dimensions": 4096,
+    "indexed": false,
+    "status": "pending"
+  },
+  "mobile": {
+    "min_app_version": "1.0.0",
+    "estimated_cache_mb": 0,
+    "offline_capable": true
+  },
+  "lazyLoad": {
+    "enabled": true,
+    "baseUrl": "https://raw.githubusercontent.com/____username____/____moduleName____/main"
+  }
+}
