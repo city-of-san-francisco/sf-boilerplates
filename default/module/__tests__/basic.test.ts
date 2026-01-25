@@ -20,10 +20,57 @@ afterEach(async () => {
   await db.afterEach();
 });
 
-describe('first test', () => {
-  it('should pass', async () => {
-    const result = await pg.query('SELECT 1 as num');
-    expect(result.rows[0].num).toBe(1);
+describe('____moduleName____ data', () => {
+  it('should have ____collectionName____ collection', async () => {
+    const result = await pg.query(`
+      SELECT name, description FROM rag.collection WHERE name = '____collectionName____'
+    `);
+    expect(result.rows.length).toBe(1);
+  });
+
+  it('should have text-embedding-3-small model', async () => {
+    const result = await pg.query(`
+      SELECT name, provider, dimensions FROM rag.embedding_model 
+      WHERE name = 'text-embedding-3-small'
+    `);
+    expect(result.rows.length).toBe(1);
+    expect(result.rows[0].provider).toBe('openai');
+    expect(result.rows[0].dimensions).toBe(1536);
+  });
+
+  it('should have collection linked to model', async () => {
+    const result = await pg.query(`
+      SELECT cm.is_default 
+      FROM rag.collection_model cm
+      JOIN rag.collection c ON c.id = cm.collection_id
+      JOIN rag.embedding_model m ON m.id = cm.model_id
+      WHERE c.name = '____collectionName____' AND m.name = 'text-embedding-3-small'
+    `);
+    expect(result.rows.length).toBe(1);
+    expect(result.rows[0].is_default).toBe(true);
+  });
+
+  it('should have example documents', async () => {
+    const result = await pg.query(`
+      SELECT d.source_uri, d.status
+      FROM rag.document d
+      JOIN rag.collection c ON c.id = d.collection_id
+      WHERE c.name = '____collectionName____'
+    `);
+    expect(result.rows.length).toBeGreaterThan(0);
+    expect(result.rows[0].status).toBe('embedded');
+  });
+
+  it('should have chunks for documents', async () => {
+    const result = await pg.query(`
+      SELECT ch.content, ch.chunk_index
+      FROM rag.chunk ch
+      JOIN rag.document d ON d.id = ch.document_id
+      JOIN rag.collection c ON c.id = d.collection_id
+      WHERE c.name = '____collectionName____'
+      ORDER BY ch.chunk_index
+    `);
+    expect(result.rows.length).toBeGreaterThan(0);
   });
 });
 

@@ -1,6 +1,6 @@
 {
   "type": "module",
-  "requiresWorkspace": "pgpm",
+  "requiresWorkspace": "pnpm",
   "questions": [
     {
       "name": "____fullName____",
@@ -24,6 +24,11 @@
     {
       "name": "____moduleDesc____",
       "message": "Enter the module description",
+      "required": true
+    },
+    {
+      "name": "____collectionName____",
+      "message": "Enter the RAG collection name",
       "required": true
     },
     {

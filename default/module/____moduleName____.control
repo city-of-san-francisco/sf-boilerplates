@@ -1,0 +1,7 @@
+# ____moduleName____ extension
+comment = '____moduleDesc____'
+default_version = '0.0.1'
+module_pathname = '$libdir/____moduleName____'
+requires = 'rag-core'
+relocatable = false
+superuser = false

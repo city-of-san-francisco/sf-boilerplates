@@ -16,12 +16,29 @@
   "bugs": {
     "url": "https://github.com/____username____/____repoName____/issues"
   },
+  "files": [
+    "deploy",
+    "verify",
+    "revert",
+    "pgpm.plan",
+    "*.control",
+    "Makefile"
+  ],
   "scripts": {
+    "build": "true",
+    "clean": "true",
     "lint": "eslint . --fix",
     "test": "jest",
     "test:watch": "jest --watchAll"
   },
-  "keywords": [],
+  "keywords": [
+    "rag",
+    "embeddings",
+    "pgpm"
+  ],
+  "dependencies": {
+    "@sf-bot/rag-core": "^0.0.3"
+  },
   "devDependencies": {
     "pgsql-test": "^2.18.15",
     "makage": "0.1.9"
