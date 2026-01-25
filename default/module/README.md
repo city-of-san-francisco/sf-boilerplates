@@ -1,11 +1,12 @@
-# ____moduleName____
+<p align="center" width="100%">
+  <img height="250" src="https://github.com/city-of-san-francisco/.github/blob/main/assets/logo.svg" />
+</p>
 
 <p align="center" width="100%">
-  <a href="https://github.com/____username____/____repoName____/actions/workflows/ci.yml">
-    <img height="20" src="https://github.com/____username____/____repoName____/actions/workflows/ci.yml/badge.svg" />
-  </a>
-   <a href="https://www.npmjs.com/package/____moduleName____"><img height="20" src="https://img.shields.io/github/package-json/v/____username____/____repoName____?filename=packages%2F____moduleName____%2Fpackage.json"/></a>
+   <a href="https://github.com/city-of-san-francisco/city-of-san-francisco/blob/main/LICENSE"><img height="20" src="https://img.shields.io/badge/license-MIT-blue.svg"/></a>
 </p>
+
+# ____moduleName____
 
 A database module for the City of San Francisco civic technology initiative.
 
