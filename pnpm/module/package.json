@@ -4,7 +4,7 @@
   "author": "____fullName____ <____email____>",
   "description": "____moduleDesc____",
   "homepage": "https://github.com/____username____/____repoName____",
-  "license": "____license____",
+  "license": "SF",
   "publishConfig": {
     "access": "____access____",
     "directory": "dist"
