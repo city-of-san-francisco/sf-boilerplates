@@ -1,3 +1,11 @@
+<p align="center" width="100%">
+  <img height="250" src="https://github.com/city-of-san-francisco/.github/blob/main/assets/logo.svg" />
+</p>
+
+<p align="center" width="100%">
+   <a href="https://github.com/city-of-san-francisco/city-of-san-francisco/blob/main/LICENSE"><img height="20" src="https://img.shields.io/badge/license-MIT-blue.svg"/></a>
+</p>
+
 # sf-boilerplates
 
 Boilerplate templates for building useful applications for the City of San Francisco using [pgpm](https://www.npmjs.com/package/@pgpmjs/cli), the PostgreSQL Package Manager. These templates are designed to help developers quickly scaffold database-driven applications that serve the needs of San Francisco residents, city departments, and civic organizations.
