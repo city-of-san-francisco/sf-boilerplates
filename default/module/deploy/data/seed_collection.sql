@@ -18,7 +18,7 @@ ON CONFLICT (name) DO NOTHING;
 -- Create the collection
 INSERT INTO rag.collection (name, description, chunk_config, metadata)
 VALUES (
-  '____collectionName____',
+  'my-collection',
   '____moduleDesc____',
   '{"strategy": "semantic", "max_tokens": 512, "overlap_tokens": 50}'::jsonb,
   '{"source": "____moduleName____", "version": "0.0.1"}'::jsonb
@@ -29,33 +29,33 @@ ON CONFLICT (name) DO NOTHING;
 INSERT INTO rag.collection_model (collection_id, model_id, is_default)
 SELECT c.id, m.id, true
 FROM rag.collection c, rag.embedding_model m
-WHERE c.name = '____collectionName____' AND m.name = 'text-embedding-3-small'
+WHERE c.name = 'my-collection' AND m.name = 'text-embedding-3-small'
 ON CONFLICT (collection_id, model_id) DO NOTHING;
 
 -- Example document
 INSERT INTO rag.document (collection_id, source_uri, source_type, content, content_hash, metadata, status)
 SELECT 
   c.id,
-  'https://example.com/____collectionName____/doc1',
+  'https://example.com/my-collection/doc1',
   'url',
-  'This is an example document for the ____collectionName____ collection. Replace this with your actual content.',
-  'sha256:example_____collectionName_____001',
+  'This is an example document for the my-collection collection. Replace this with your actual content.',
+  'sha256:example_my-collection_001',
   '{"title": "Example Document", "category": "example"}'::jsonb,
   'embedded'
 FROM rag.collection c
-WHERE c.name = '____collectionName____'
+WHERE c.name = 'my-collection'
 ON CONFLICT (collection_id, content_hash) DO NOTHING;
 
 -- Example chunk for the document
 WITH doc AS (
   SELECT d.id FROM rag.document d
   JOIN rag.collection c ON c.id = d.collection_id
-  WHERE c.name = '____collectionName____' AND d.content_hash = 'sha256:example_____collectionName_____001'
+  WHERE c.name = 'my-collection' AND d.content_hash = 'sha256:example_my-collection_001'
 )
 INSERT INTO rag.chunk (document_id, content, chunk_index, start_offset, end_offset, token_count, metadata)
 SELECT 
   doc.id,
-  'This is an example document for the ____collectionName____ collection. Replace this with your actual content.',
+  'This is an example document for the my-collection collection. Replace this with your actual content.',
   0,
   0,
   100,

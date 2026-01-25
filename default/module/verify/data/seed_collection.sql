@@ -2,6 +2,6 @@
 
 BEGIN;
 
-SELECT 1 FROM rag.collection WHERE name = '____collectionName____';
+SELECT 1 FROM rag.collection WHERE name = 'my-collection';
 
 ROLLBACK;
