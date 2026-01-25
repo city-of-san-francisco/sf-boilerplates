@@ -10,7 +10,7 @@
 
 ____moduleDesc____
 
-This is a pgpm module that seeds RAG embeddings into the `____collectionName____` collection.
+This is a pgpm module that seeds RAG embeddings into the `my-collection` collection.
 
 ## Prerequisites
 
@@ -46,7 +46,7 @@ pgpm deploy --database your_db --createdb --yes
 
 This module includes:
 
-- `deploy/data/seed_collection.sql` - Seeds the `____collectionName____` collection with example documents and chunks
+- `deploy/data/seed_collection.sql` - Seeds the `my-collection` collection with example documents and chunks
 - `revert/data/seed_collection.sql` - Removes the seeded data
 - `verify/data/seed_collection.sql` - Verifies the collection exists
 - `____moduleName____.control` - PostgreSQL extension control file (requires rag-core)

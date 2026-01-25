@@ -2,4 +2,4 @@
 %project=____moduleName____
 %uri=____moduleName____
 
-data/seed_collection 2026-01-25T00:00:00Z ____username____ <____email____> # seed ____collectionName____ collection with example data
+data/seed_collection 2026-01-25T00:00:00Z ____username____ <____email____> # seed my-collection collection with example data

@@ -21,9 +21,9 @@ afterEach(async () => {
 });
 
 describe('____moduleName____ data', () => {
-  it('should have ____collectionName____ collection', async () => {
+  it('should have my-collection collection', async () => {
     const result = await pg.query(`
-      SELECT name, description FROM rag.collection WHERE name = '____collectionName____'
+      SELECT name, description FROM rag.collection WHERE name = 'my-collection'
     `);
     expect(result.rows.length).toBe(1);
   });
@@ -44,7 +44,7 @@ describe('____moduleName____ data', () => {
       FROM rag.collection_model cm
       JOIN rag.collection c ON c.id = cm.collection_id
       JOIN rag.embedding_model m ON m.id = cm.model_id
-      WHERE c.name = '____collectionName____' AND m.name = 'text-embedding-3-small'
+      WHERE c.name = 'my-collection' AND m.name = 'text-embedding-3-small'
     `);
     expect(result.rows.length).toBe(1);
     expect(result.rows[0].is_default).toBe(true);
@@ -55,7 +55,7 @@ describe('____moduleName____ data', () => {
       SELECT d.source_uri, d.status
       FROM rag.document d
       JOIN rag.collection c ON c.id = d.collection_id
-      WHERE c.name = '____collectionName____'
+      WHERE c.name = 'my-collection'
     `);
     expect(result.rows.length).toBeGreaterThan(0);
     expect(result.rows[0].status).toBe('embedded');
@@ -67,7 +67,7 @@ describe('____moduleName____ data', () => {
       FROM rag.chunk ch
       JOIN rag.document d ON d.id = ch.document_id
       JOIN rag.collection c ON c.id = d.collection_id
-      WHERE c.name = '____collectionName____'
+      WHERE c.name = 'my-collection'
       ORDER BY ch.chunk_index
     `);
     expect(result.rows.length).toBeGreaterThan(0);
