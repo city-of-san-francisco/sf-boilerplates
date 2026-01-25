@@ -26,10 +26,9 @@
       "required": true
     },
     {
-      "name": "____license____",
-      "message": "Choose a license",
-      "type": "list",
-      "optionsFrom": "licenses",
+      "name": "____year____",
+      "message": "Copyright year",
+      "defaultFrom": "date.year",
       "required": true
     }
   ]
