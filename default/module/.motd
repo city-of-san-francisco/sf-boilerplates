@@ -1,4 +1,7 @@
 
 Next steps:
 
+  cd packages/____moduleName____
   pgpm install @sf-bot/rag-core @sf-bot/rag-functions @sf-bot/rag-indexes
+  pnpm install
+  pnpm test
