@@ -12,13 +12,12 @@ ____moduleDesc____
 
 This is a pgpm module that seeds RAG embeddings into the `my-collection` collection.
 
-## Prerequisites
+## Getting Started
 
-This module requires the RAG schema from `@sf-bot/rag-core`. Before deploying, install the required schemas:
+After running `pgpm init`, install the required RAG schemas:
 
 ```sh
-# Install pgpm dependencies (installs rag-core schema)
-pgpm install
+pgpm install @sf-bot/rag-core @sf-bot/rag-functions @sf-bot/rag-indexes
 ```
 
 ## Developing
@@ -28,9 +27,6 @@ This module was generated with `pgpm init` using the [sf-boilerplates](https://g
 ```sh
 # Install npm dependencies
 pnpm install
-
-# Install pgpm dependencies (rag-core schema)
-pgpm install
 
 # Run tests
 pnpm test
