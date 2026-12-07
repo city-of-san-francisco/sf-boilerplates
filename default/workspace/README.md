@@ -8,7 +8,7 @@
 
 # ____repoName____
 
-A civic technology application for the City of San Francisco.
+A San Francisco Data civic technology application.
 
 ## Getting Started
 
@@ -46,7 +46,7 @@ See [Prerequisites](https://constructive.io/learn/quickstart/prerequisites) for 
 
 ## About
 
-This project is part of the City of San Francisco's civic technology initiative, aimed at building useful applications that serve residents, city departments, and civic organizations.
+This project is part of San Francisco Data, an open-source civic technology effort aimed at building useful applications for San Francisco residents, researchers, and community organizations.
 
 ## Disclaimer
 

@@ -1,5 +1,5 @@
 -- Deploy data/seed_collection to pg
--- made with <3 @ city-of-san-francisco
+-- made with <3 @ San Francisco Data
 
 -- requires: @sf-bot/rag-core
 

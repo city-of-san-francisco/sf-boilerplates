@@ -1,7 +1,7 @@
 {
   "name": "sf-boilerplates",
   "version": "1.0.0",
-  "description": "Boilerplate templates for building useful applications for the City of San Francisco",
+  "description": "Boilerplate templates for San Francisco Data applications",
   "scripts": {
     "find-placeholders": "ts-node scripts/find-placeholders.ts",
     "find-placeholders:default": "ts-node scripts/find-placeholders.ts ./default",
