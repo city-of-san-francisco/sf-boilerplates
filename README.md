@@ -8,11 +8,11 @@
 
 # sf-boilerplates
 
-Boilerplate templates for building useful applications for the City of San Francisco using [pgpm](https://www.npmjs.com/package/@pgpmjs/cli), the PostgreSQL Package Manager. These templates are designed to help developers quickly scaffold database-driven applications that serve the needs of San Francisco residents, city departments, and civic organizations.
+Boilerplate templates from San Francisco Data for building San Francisco open-data and civic technology applications using [pgpm](https://www.npmjs.com/package/@pgpmjs/cli), the PostgreSQL Package Manager. These templates help developers quickly scaffold database-driven applications for San Francisco residents, researchers, and community organizations.
 
 ## About
 
-This repository provides project templates optimized for civic technology applications, including public services and citizen engagement platforms, city department internal tools and dashboards, open data initiatives and transparency applications, community resource management systems, permit and licensing systems, and public safety and emergency response tools.
+This repository provides project templates optimized for San Francisco Data and civic technology applications, including public services and community engagement platforms, open data dashboards and analytics tools, transparency applications, community resource management systems, permit and licensing explorers, and public safety and emergency response tools.
 
 ## Prerequisites
 
@@ -42,7 +42,7 @@ Since this is a custom boilerplates repository (not the default pgpm-boilerplate
 pgpm init workspace --repo city-of-san-francisco/sf-boilerplates
 ```
 
-This creates a new workspace directory with all the scaffolding needed for a City of San Francisco civic technology project.
+This creates a new workspace directory with all the scaffolding needed for a San Francisco Data project.
 
 ### Create a New Module
 
@@ -287,6 +287,6 @@ pgpm cache clean
 
 ## Contributing
 
-We welcome contributions from developers interested in civic technology and improving services for San Francisco. Please ensure your contributions align with the city's goals of transparency, accessibility, and public benefit.
+We welcome contributions from developers interested in San Francisco open data and civic technology. Please ensure your contributions align with the goals of transparency, accessibility, and public benefit.
 
 When contributing new boilerplates, please include appropriate documentation and ensure templates follow the placeholder conventions described above.
